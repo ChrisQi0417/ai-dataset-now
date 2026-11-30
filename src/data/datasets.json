@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T14:16:29.854Z",
+  "generatedAt": "2026-11-30T16:56:52.721Z",
   "itemCount": 50,
   "ranking": {
     "freshnessWeight": 0.42,
@@ -9,9 +9,9 @@
     "note": "综合最近更新时间、社区使用信号、描述/许可/标签完整度"
   },
   "sourceCounts": {
-    "GitHub": 24,
+    "GitHub": 18,
     "Hugging Face": 24,
-    "Zenodo": 2
+    "Zenodo": 8
   },
   "sourceStatus": [
     {
@@ -60,7 +60,7 @@
       "source": "GitHub",
       "sourceKey": "github",
       "url": "https://github.com/huggingface/datasets",
-      "updatedAt": "2026-11-27T14:34:17.000Z",
+      "updatedAt": "2026-11-30T15:05:41.000Z",
       "license": "Apache-2.0",
       "format": "Python repository",
       "tags": [
@@ -73,13 +73,13 @@
       ],
       "metrics": {
         "downloads": 0,
-        "likes": 22198,
-        "stars": 22198,
-        "forks": 3707
+        "likes": 22200,
+        "stars": 22200,
+        "forks": 3713
       },
       "quality": 95,
-      "score": 83,
-      "freshness": 96,
+      "score": 84,
+      "freshness": 100,
       "popularity": 63,
       "signals": {
         "hasDescription": true,
@@ -111,13 +111,13 @@
       ],
       "metrics": {
         "downloads": 0,
-        "likes": 10320,
-        "stars": 10320,
-        "forks": 1646
+        "likes": 10324,
+        "stars": 10324,
+        "forks": 1645
       },
       "quality": 95,
-      "score": 82,
-      "freshness": 98,
+      "score": 81,
+      "freshness": 96,
       "popularity": 58,
       "signals": {
         "hasDescription": true,
@@ -129,6 +129,44 @@
       "rank": 2
     },
     {
+      "id": "github:tensorflow/datasets",
+      "title": "datasets",
+      "fullName": "tensorflow/datasets",
+      "description": "TFDS is a collection of datasets ready to use with TensorFlow, Jax, ...",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "url": "https://github.com/tensorflow/datasets",
+      "updatedAt": "2026-11-30T09:34:26.000Z",
+      "license": "Apache-2.0",
+      "format": "Python repository",
+      "tags": [
+        "data",
+        "dataset",
+        "datasets",
+        "jax",
+        "machine learning",
+        "numpy"
+      ],
+      "metrics": {
+        "downloads": 0,
+        "likes": 4611,
+        "stars": 4611,
+        "forks": 1599
+      },
+      "quality": 95,
+      "score": 80,
+      "freshness": 99,
+      "popularity": 54,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 7,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 3
+    },
+    {
       "id": "github:logpai/loghub",
       "title": "loghub",
       "fullName": "logpai/loghub",
@@ -136,7 +174,7 @@
       "source": "GitHub",
       "sourceKey": "github",
       "url": "https://github.com/logpai/loghub",
-      "updatedAt": "2026-11-29T12:57:57.000Z",
+      "updatedAt": "2026-11-30T14:55:48.000Z",
       "license": "NOASSERTION",
       "format": "Open source",
       "tags": [
@@ -164,7 +202,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "github:ai4s-research/awesome-ai-for-science",
@@ -174,7 +212,7 @@
       "source": "GitHub",
       "sourceKey": "github",
       "url": "https://github.com/ai4s-research/awesome-ai-for-science",
-      "updatedAt": "2026-11-29T08:34:23.000Z",
+      "updatedAt": "2026-11-30T08:32:41.000Z",
       "license": "MIT",
       "format": "Open source",
       "tags": [
@@ -189,11 +227,11 @@
         "downloads": 0,
         "likes": 2125,
         "stars": 2125,
-        "forks": 286
+        "forks": 287
       },
       "quality": 95,
       "score": 78,
-      "freshness": 100,
+      "freshness": 99,
       "popularity": 47,
       "signals": {
         "hasDescription": true,
@@ -202,7 +240,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "github:huggingface/dataset-viewer",
@@ -212,7 +250,7 @@
       "source": "GitHub",
       "sourceKey": "github",
       "url": "https://github.com/huggingface/dataset-viewer",
-      "updatedAt": "2026-11-29T13:47:53.000Z",
+      "updatedAt": "2026-11-30T16:46:26.000Z",
       "license": "Apache-2.0",
       "format": "Python repository",
       "tags": [
@@ -227,7 +265,7 @@
         "downloads": 0,
         "likes": 913,
         "stars": 913,
-        "forks": 146
+        "forks": 147
       },
       "quality": 95,
       "score": 76,
@@ -240,7 +278,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "github:alchaincyf/huashu-bird-sticker",
@@ -263,13 +301,13 @@
       ],
       "metrics": {
         "downloads": 0,
-        "likes": 827,
-        "stars": 827,
+        "likes": 829,
+        "stars": 829,
         "forks": 155
       },
       "quality": 95,
-      "score": 76,
-      "freshness": 100,
+      "score": 75,
+      "freshness": 98,
       "popularity": 42,
       "signals": {
         "hasDescription": true,
@@ -278,7 +316,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "hf:Rapidata/text-to-3d-with-llm-code",
@@ -300,14 +338,14 @@
         "license:cc by 4.0"
       ],
       "metrics": {
-        "downloads": 5339,
+        "downloads": 5143,
         "likes": 52,
         "stars": 0,
         "forks": 0
       },
       "quality": 96,
-      "score": 76,
-      "freshness": 97,
+      "score": 75,
+      "freshness": 95,
       "popularity": 44,
       "signals": {
         "hasDescription": true,
@@ -316,7 +354,120 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 7
+      "rank": 8
+    },
+    {
+      "id": "github:ktwu01/benchmark-radar",
+      "title": "benchmark-radar",
+      "fullName": "ktwu01/benchmark-radar",
+      "description": "The largest and latest Living Database and Search Engine for AI Benchmarks and Evaluation. Track 52,867+ AI benchmark, eval, dataset, and data-quality records from 41 public sources, with linked evidence and daily upd…",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "url": "https://github.com/ktwu01/benchmark-radar",
+      "updatedAt": "2026-11-30T16:51:28.000Z",
+      "license": "MIT",
+      "format": "Python repository",
+      "tags": [
+        "agent benchmark",
+        "agent benchmarking",
+        "agent benchmarks",
+        "ai benchmark",
+        "ai eval",
+        "ai evals"
+      ],
+      "metrics": {
+        "downloads": 0,
+        "likes": 418,
+        "stars": 418,
+        "forks": 65
+      },
+      "quality": 95,
+      "score": 74,
+      "freshness": 100,
+      "popularity": 37,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 19,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 9
+    },
+    {
+      "id": "github:aimacode/aima-data",
+      "title": "aima-data",
+      "fullName": "aimacode/aima-data",
+      "description": "Datasets for the algorithms of Russell and Norvig's \"Artificial Intelligence: A Modern Approach\"",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "url": "https://github.com/aimacode/aima-data",
+      "updatedAt": "2026-11-30T16:43:54.000Z",
+      "license": "NOASSERTION",
+      "format": "Open source",
+      "tags": [
+        "aima",
+        "aimacode",
+        "artificial intelligence",
+        "datasets",
+        "russell norvig"
+      ],
+      "metrics": {
+        "downloads": 0,
+        "likes": 284,
+        "stars": 284,
+        "forks": 274
+      },
+      "quality": 95,
+      "score": 74,
+      "freshness": 100,
+      "popularity": 37,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 5,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 10
+    },
+    {
+      "id": "github:perfectgf/lora-dataset-studio",
+      "title": "lora-dataset-studio",
+      "fullName": "perfectgf/lora-dataset-studio",
+      "description": "Free local AI studio for images and video: create and edit images, make video clips, upscale, remove backgrounds, build datasets and train LoRAs with Krea 2, FLUX, Qwen-Image 2.1, Z-Image, SDXL and MiniMax H3. One bro…",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "url": "https://github.com/perfectgf/lora-dataset-studio",
+      "updatedAt": "2026-11-30T16:03:24.000Z",
+      "license": "NOASSERTION",
+      "format": "Python repository",
+      "tags": [
+        "background removal",
+        "comfyui",
+        "dataset preparation",
+        "flux",
+        "generative ai",
+        "image captioning"
+      ],
+      "metrics": {
+        "downloads": 0,
+        "likes": 408,
+        "stars": 408,
+        "forks": 47
+      },
+      "quality": 95,
+      "score": 74,
+      "freshness": 100,
+      "popularity": 36,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 20,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 11
     },
     {
       "id": "github:lartpang/awesome-segmentation-saliency-dataset",
@@ -344,8 +495,8 @@
         "forks": 97
       },
       "quality": 95,
-      "score": 75,
-      "freshness": 100,
+      "score": 74,
+      "freshness": 98,
       "popularity": 40,
       "signals": {
         "hasDescription": true,
@@ -354,7 +505,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 8
+      "rank": 12
     },
     {
       "id": "github:ENSTA-U2IS-AI/awesome-uncertainty-deeplearning",
@@ -382,8 +533,8 @@
         "forks": 82
       },
       "quality": 95,
-      "score": 75,
-      "freshness": 99,
+      "score": 74,
+      "freshness": 97,
       "popularity": 41,
       "signals": {
         "hasDescription": true,
@@ -392,83 +543,83 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 9
+      "rank": 13
     },
     {
-      "id": "github:ktwu01/benchmark-radar",
-      "title": "benchmark-radar",
-      "fullName": "ktwu01/benchmark-radar",
-      "description": "The largest and latest Living Database and Search Engine for AI Benchmarks and Evaluation. Track 52,867+ AI benchmark, eval, dataset, and data-quality records from 41 public sources, with linked evidence and daily upd…",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/ktwu01/benchmark-radar",
-      "updatedAt": "2026-11-29T14:12:03.000Z",
-      "license": "MIT",
-      "format": "Python repository",
+      "id": "hf:br-llm-data/cutia-corpus-v1",
+      "title": "Cutia Corpus V1",
+      "fullName": "br-llm-data/cutia-corpus-v1",
+      "description": "CutIA-Corpus v1.2 Corpus em português para pré-treinamento continuado (CPT) de modelos de linguagem, montado pelo grupo BR-LLM. Reúne 35 fontes num schema único, deduplicadas entre si (exato e fuzzy), com contagem de…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/br-llm-data/cutia-corpus-v1",
+      "updatedAt": "2026-11-30T15:43:15.000Z",
+      "license": "未标注",
+      "format": "Dataset",
       "tags": [
-        "agent benchmark",
-        "agent benchmarking",
-        "agent benchmarks",
-        "ai benchmark",
-        "ai eval",
-        "ai evals"
+        "text generation",
+        "tabular",
+        "text",
+        "language:pt",
+        "size categories:1B<n<10B",
+        "format:parquet"
       ],
       "metrics": {
-        "downloads": 0,
-        "likes": 414,
-        "stars": 414,
-        "forks": 65
+        "downloads": 16623,
+        "likes": 0,
+        "stars": 0,
+        "forks": 0
       },
-      "quality": 95,
-      "score": 74,
+      "quality": 76,
+      "score": 73,
       "freshness": 100,
-      "popularity": 37,
+      "popularity": 42,
       "signals": {
         "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 19,
+        "hasLicense": false,
+        "tagCount": 3,
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 10
+      "rank": 14
     },
     {
-      "id": "github:perfectgf/lora-dataset-studio",
-      "title": "lora-dataset-studio",
-      "fullName": "perfectgf/lora-dataset-studio",
-      "description": "Free local LoRA training studio: build character, style and concept datasets from one photo or a big image folder, caption them (JoyCaption, prose or booru tags), train LoRAs with ai-toolkit for Krea 2, FLUX.1, FLUX.2…",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/perfectgf/lora-dataset-studio",
-      "updatedAt": "2026-11-29T12:05:19.000Z",
-      "license": "NOASSERTION",
-      "format": "Python repository",
+      "id": "hf:llmtechresearch/AFTER",
+      "title": "AFTER",
+      "fullName": "llmtechresearch/AFTER",
+      "description": "AFTER v0.1 AFTER is a benchmark for studying whether an LLM agent can revise a skill using experience from one workplace task and reuse it on another. A skill is a Markdown guide to a procedure such as debugging code…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/llmtechresearch/AFTER",
+      "updatedAt": "2026-11-30T10:21:25.000Z",
+      "license": "apache-2.0",
+      "format": "Dataset",
       "tags": [
-        "ai toolkit",
-        "character consistency",
-        "comfyui",
-        "dataset preparation",
-        "diffusion models",
-        "fine tuning"
+        "language:en",
+        "license:apache 2.0",
+        "size categories:n<1K",
+        "arxiv:2606.23127",
+        "region:us",
+        "benchmark"
       ],
       "metrics": {
-        "downloads": 0,
-        "likes": 406,
-        "stars": 406,
-        "forks": 46
+        "downloads": 4346,
+        "likes": 15,
+        "stars": 0,
+        "forks": 0
       },
-      "quality": 95,
-      "score": 74,
+      "quality": 80,
+      "score": 73,
       "freshness": 100,
-      "popularity": 36,
+      "popularity": 41,
       "signals": {
         "hasDescription": true,
         "hasLicense": true,
-        "tagCount": 20,
+        "tagCount": 0,
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 11
+      "rank": 15
     },
     {
       "id": "github:R6410418/Jackrong-llm-finetuning-guide",
@@ -493,11 +644,11 @@
         "downloads": 0,
         "likes": 1760,
         "stars": 1760,
-        "forks": 277
+        "forks": 278
       },
       "quality": 75,
-      "score": 74,
-      "freshness": 99,
+      "score": 73,
+      "freshness": 97,
       "popularity": 46,
       "signals": {
         "hasDescription": false,
@@ -506,83 +657,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 12
-    },
-    {
-      "id": "hf:modelpricewatch/llm-token-price-history",
-      "title": "Llm Token Price History",
-      "fullName": "modelpricewatch/llm-token-price-history",
-      "description": "LLM Token Price History A tidy, daily-snapshotted time series of large-language-model token prices (input / output / cached, per 1M tokens) and context windows, across 334 models from every major provider — plus the c…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/modelpricewatch/llm-token-price-history",
-      "updatedAt": "2026-11-29T08:00:44.000Z",
-      "license": "cc-by-4.0",
-      "format": "Dataset",
-      "tags": [
-        "tabular regression",
-        "language:en",
-        "license:cc by 4.0",
-        "size categories:1K<n<10K",
-        "region:us",
-        "llm"
-      ],
-      "metrics": {
-        "downloads": 13592,
-        "likes": 0,
-        "stars": 0,
-        "forks": 0
-      },
-      "quality": 84,
-      "score": 73,
-      "freshness": 100,
-      "popularity": 41,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 1,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 13
-    },
-    {
-      "id": "github:chaw1/datakeel",
-      "title": "datakeel",
-      "fullName": "chaw1/datakeel",
-      "description": "Local-first workbench for auditable AI datasets, traceable business metrics, and human-approved MCP agents.",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/chaw1/datakeel",
-      "updatedAt": "2026-11-29T04:42:32.000Z",
-      "license": "Apache-2.0",
-      "format": "Python repository",
-      "tags": [
-        "ai datasets",
-        "data catalog",
-        "data governance",
-        "data labeling",
-        "data lineage",
-        "data quality"
-      ],
-      "metrics": {
-        "downloads": 0,
-        "likes": 409,
-        "stars": 409,
-        "forks": 9
-      },
-      "quality": 95,
-      "score": 73,
-      "freshness": 99,
-      "popularity": 34,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 20,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 14
+      "rank": 16
     },
     {
       "id": "github:nolabs-ai/deepfabric",
@@ -611,7 +686,7 @@
       },
       "quality": 95,
       "score": 73,
-      "freshness": 95,
+      "freshness": 93,
       "popularity": 41,
       "signals": {
         "hasDescription": true,
@@ -620,7 +695,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 15
+      "rank": 17
     },
     {
       "id": "hf:Mausbiber/local-gpu-llm-benchmarks",
@@ -630,7 +705,7 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "url": "https://huggingface.co/datasets/Mausbiber/local-gpu-llm-benchmarks",
-      "updatedAt": "2026-11-29T09:30:16.000Z",
+      "updatedAt": "2026-11-30T11:27:12.000Z",
       "license": "cc-by-4.0",
       "format": "Dataset",
       "tags": [
@@ -642,7 +717,7 @@
         "size categories:10K<n<100K"
       ],
       "metrics": {
-        "downloads": 2129,
+        "downloads": 2098,
         "likes": 2,
         "stars": 0,
         "forks": 0
@@ -658,7 +733,45 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 16
+      "rank": 18
+    },
+    {
+      "id": "github:asigalov61/Tegridy-MIDI-Dataset",
+      "title": "Tegridy-MIDI-Dataset",
+      "fullName": "asigalov61/Tegridy-MIDI-Dataset",
+      "description": "Tegridy MIDI Dataset for precise and effective Music AI models creation.",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "url": "https://github.com/asigalov61/Tegridy-MIDI-Dataset",
+      "updatedAt": "2026-11-30T09:12:25.000Z",
+      "license": "Apache-2.0",
+      "format": "Python repository",
+      "tags": [
+        "artificial intelligence",
+        "dataset",
+        "datasets",
+        "karaoke",
+        "midi",
+        "midi converter"
+      ],
+      "metrics": {
+        "downloads": 0,
+        "likes": 303,
+        "stars": 303,
+        "forks": 22
+      },
+      "quality": 95,
+      "score": 72,
+      "freshness": 99,
+      "popularity": 34,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 20,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 19
     },
     {
       "id": "hf:llmlatency/llm-latency-tracker",
@@ -668,7 +781,7 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "url": "https://huggingface.co/datasets/llmlatency/llm-latency-tracker",
-      "updatedAt": "2026-11-29T07:50:56.000Z",
+      "updatedAt": "2026-11-30T07:50:58.000Z",
       "license": "cc-by-4.0",
       "format": "Dataset",
       "tags": [
@@ -680,14 +793,14 @@
         "format:csv"
       ],
       "metrics": {
-        "downloads": 2198,
+        "downloads": 2081,
         "likes": 2,
         "stars": 0,
         "forks": 0
       },
       "quality": 88,
       "score": 72,
-      "freshness": 100,
+      "freshness": 99,
       "popularity": 35,
       "signals": {
         "hasDescription": true,
@@ -696,7 +809,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 17
+      "rank": 20
     },
     {
       "id": "hf:themohal/saraiki-llm-dataset",
@@ -706,7 +819,7 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "url": "https://huggingface.co/datasets/themohal/saraiki-llm-dataset",
-      "updatedAt": "2026-11-29T07:46:41.000Z",
+      "updatedAt": "2026-11-30T07:28:48.000Z",
       "license": "cc-by-nc-4.0",
       "format": "Dataset",
       "tags": [
@@ -718,14 +831,14 @@
         "size categories:100K<n<1M"
       ],
       "metrics": {
-        "downloads": 2898,
+        "downloads": 2960,
         "likes": 0,
         "stars": 0,
         "forks": 0
       },
       "quality": 92,
       "score": 72,
-      "freshness": 100,
+      "freshness": 99,
       "popularity": 35,
       "signals": {
         "hasDescription": true,
@@ -734,7 +847,83 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 18
+      "rank": 21
+    },
+    {
+      "id": "hf:modelpricewatch/llm-token-price-history",
+      "title": "Llm Token Price History",
+      "fullName": "modelpricewatch/llm-token-price-history",
+      "description": "LLM Token Price History A tidy, daily-snapshotted time series of large-language-model token prices (input / output / cached, per 1M tokens) and context windows, across 334 models from every major provider — plus the c…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/modelpricewatch/llm-token-price-history",
+      "updatedAt": "2026-11-29T08:00:44.000Z",
+      "license": "cc-by-4.0",
+      "format": "Dataset",
+      "tags": [
+        "tabular regression",
+        "language:en",
+        "license:cc by 4.0",
+        "size categories:1K<n<10K",
+        "region:us",
+        "llm"
+      ],
+      "metrics": {
+        "downloads": 10949,
+        "likes": 0,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 84,
+      "score": 72,
+      "freshness": 98,
+      "popularity": 40,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 1,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 22
+    },
+    {
+      "id": "github:chaw1/datakeel",
+      "title": "datakeel",
+      "fullName": "chaw1/datakeel",
+      "description": "Local-first workbench for auditable AI datasets, traceable business metrics, and human-approved MCP agents.",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "url": "https://github.com/chaw1/datakeel",
+      "updatedAt": "2026-11-29T04:42:32.000Z",
+      "license": "Apache-2.0",
+      "format": "Python repository",
+      "tags": [
+        "ai datasets",
+        "data catalog",
+        "data governance",
+        "data labeling",
+        "data lineage",
+        "data quality"
+      ],
+      "metrics": {
+        "downloads": 0,
+        "likes": 427,
+        "stars": 427,
+        "forks": 11
+      },
+      "quality": 95,
+      "score": 72,
+      "freshness": 97,
+      "popularity": 35,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 20,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 23
     },
     {
       "id": "github:Continuum-AI-Corp/Orca-AI-Incident-Archive",
@@ -757,14 +946,14 @@
       ],
       "metrics": {
         "downloads": 0,
-        "likes": 527,
-        "stars": 527,
-        "forks": 23
+        "likes": 569,
+        "stars": 569,
+        "forks": 58
       },
       "quality": 95,
       "score": 72,
-      "freshness": 97,
-      "popularity": 37,
+      "freshness": 95,
+      "popularity": 38,
       "signals": {
         "hasDescription": true,
         "hasLicense": true,
@@ -772,7 +961,45 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 19
+      "rank": 24
+    },
+    {
+      "id": "github:tyang816/Awesome-TCM-LLM",
+      "title": "Awesome-TCM-LLM",
+      "fullName": "tyang816/Awesome-TCM-LLM",
+      "description": "开源AI中医大模型、数据、新闻、专利、导师、学习资料合集 (Open-source Traditional Chinese Medical Large Language Models, Datasets, News and Patents hub.)",
+      "source": "GitHub",
+      "sourceKey": "github",
+      "url": "https://github.com/tyang816/Awesome-TCM-LLM",
+      "updatedAt": "2026-11-30T15:07:35.000Z",
+      "license": "MIT",
+      "format": "Python repository",
+      "tags": [
+        "chinese",
+        "dataset",
+        "llm",
+        "medical",
+        "news",
+        "patents"
+      ],
+      "metrics": {
+        "downloads": 0,
+        "likes": 148,
+        "stars": 148,
+        "forks": 28
+      },
+      "quality": 95,
+      "score": 71,
+      "freshness": 100,
+      "popularity": 30,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 7,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 25
     },
     {
       "id": "hf:Shunchang/multimodal-em-data",
@@ -794,14 +1021,14 @@
         "size categories:1K<n<10K"
       ],
       "metrics": {
-        "downloads": 6545,
+        "downloads": 6481,
         "likes": 0,
         "stars": 0,
         "forks": 0
       },
       "quality": 92,
-      "score": 72,
-      "freshness": 96,
+      "score": 71,
+      "freshness": 94,
       "popularity": 38,
       "signals": {
         "hasDescription": true,
@@ -810,193 +1037,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 20
-    },
-    {
-      "id": "hf:MARK18964758/LLM_for_novel_with_history_and_superheroines",
-      "title": "LLM For Novel With History And Superheroines",
-      "fullName": "MARK18964758/LLM_for_novel_with_history_and_superheroines",
-      "description": "LLM for novel with history and superheroines This dataset contains the complete text of several novel, fully generated with the assistance of open-source large language models (LLMs). It represents an experiment in la…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/MARK18964758/LLM_for_novel_with_history_and_superheroines",
-      "updatedAt": "2026-11-29T03:19:42.000Z",
-      "license": "mit",
-      "format": "Dataset",
-      "tags": [
-        "license:mit",
-        "region:us"
-      ],
-      "metrics": {
-        "downloads": 3688,
-        "likes": 1,
-        "stars": 0,
-        "forks": 0
-      },
-      "quality": 80,
-      "score": 71,
-      "freshness": 99,
-      "popularity": 37,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 0,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 21
-    },
-    {
-      "id": "github:tyang816/Awesome-TCM-LLM",
-      "title": "Awesome-TCM-LLM",
-      "fullName": "tyang816/Awesome-TCM-LLM",
-      "description": "开源AI中医大模型、数据、新闻、专利、导师、学习资料合集 (Open-source Traditional Chinese Medical Large Language Models, Datasets, News and Patents hub.)",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/tyang816/Awesome-TCM-LLM",
-      "updatedAt": "2026-11-28T15:17:17.000Z",
-      "license": "MIT",
-      "format": "Python repository",
-      "tags": [
-        "chinese",
-        "dataset",
-        "llm",
-        "medical",
-        "news",
-        "patents"
-      ],
-      "metrics": {
-        "downloads": 0,
-        "likes": 148,
-        "stars": 148,
-        "forks": 28
-      },
-      "quality": 95,
-      "score": 71,
-      "freshness": 98,
-      "popularity": 30,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 7,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 22
-    },
-    {
-      "id": "hf:inesc-id/multimodal_care",
-      "title": "Multimodal Care",
-      "fullName": "inesc-id/multimodal_care",
-      "description": "CARE: A Multimodal Corpus for Studying Speech and Non-Verbal Communication Across Multiple Medical Conditions CARE is a multimodal English dataset comprising approximately 144 hours of clinical interviews from 622 pro…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/inesc-id/multimodal_care",
-      "updatedAt": "2026-11-27T15:06:20.000Z",
-      "license": "other",
-      "format": "Dataset",
-      "tags": [
-        "audio classification",
-        "video classification",
-        "text classification",
-        "tabular classification",
-        "tabular",
-        "text"
-      ],
-      "metrics": {
-        "downloads": 731,
-        "likes": 4,
-        "stars": 0,
-        "forks": 0
-      },
-      "quality": 100,
-      "score": 71,
-      "freshness": 96,
-      "popularity": 31,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 7,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 23
-    },
-    {
-      "id": "hf:llmtechresearch/AFTER",
-      "title": "AFTER",
-      "fullName": "llmtechresearch/AFTER",
-      "description": "AFTER v0.1 AFTER is a benchmark for studying whether an LLM agent can revise a skill using experience from one workplace task and reuse it on another. A skill is a Markdown guide to a procedure such as debugging code…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/llmtechresearch/AFTER",
-      "updatedAt": "2026-11-27T10:50:49.000Z",
-      "license": "apache-2.0",
-      "format": "Dataset",
-      "tags": [
-        "language:en",
-        "license:apache 2.0",
-        "size categories:n<1K",
-        "arxiv:2606.23127",
-        "region:us",
-        "benchmark"
-      ],
-      "metrics": {
-        "downloads": 4379,
-        "likes": 15,
-        "stars": 0,
-        "forks": 0
-      },
-      "quality": 80,
-      "score": 71,
-      "freshness": 96,
-      "popularity": 41,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 0,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 24
-    },
-    {
-      "id": "github:wadeKeith/Awesome-Embodied-AI",
-      "title": "Awesome-Embodied-AI",
-      "fullName": "wadeKeith/Awesome-Embodied-AI",
-      "description": "Curated embodied AI list: surveys, VLA models, datasets, simulators, humanoids, robot learning, and safety resources.",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/wadeKeith/Awesome-Embodied-AI",
-      "updatedAt": "2026-11-27T04:01:10.000Z",
-      "license": "MIT",
-      "format": "Python repository",
-      "tags": [
-        "awesome list",
-        "datasets",
-        "embodied ai",
-        "humanoid robotics",
-        "physical ai",
-        "reinforcement learning"
-      ],
-      "metrics": {
-        "downloads": 0,
-        "likes": 256,
-        "stars": 256,
-        "forks": 31
-      },
-      "quality": 95,
-      "score": 71,
-      "freshness": 96,
-      "popularity": 33,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 12,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 25
+      "rank": 26
     },
     {
       "id": "hf:nvidia/Nemotron-SFT-Instruction-Following-Chat-v4",
@@ -1018,50 +1059,15 @@
         "format:json"
       ],
       "metrics": {
-        "downloads": 4807,
+        "downloads": 5425,
         "likes": 5,
         "stars": 0,
         "forks": 0
       },
       "quality": 88,
       "score": 71,
-      "freshness": 94,
+      "freshness": 92,
       "popularity": 40,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 2,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 26
-    },
-    {
-      "id": "github:allenporter/home-assistant-datasets",
-      "title": "home-assistant-datasets",
-      "fullName": "allenporter/home-assistant-datasets",
-      "description": "This package is a collection of datasets for evaluating AI Models in the context of Home Assistant.",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/allenporter/home-assistant-datasets",
-      "updatedAt": "2026-11-29T13:11:23.000Z",
-      "license": "Apache-2.0",
-      "format": "Jupyter Notebook repository",
-      "tags": [
-        "home assistant",
-        "llm",
-        "Jupyter Notebook"
-      ],
-      "metrics": {
-        "downloads": 0,
-        "likes": 285,
-        "stars": 285,
-        "forks": 24
-      },
-      "quality": 83,
-      "score": 70,
-      "freshness": 100,
-      "popularity": 34,
       "signals": {
         "hasDescription": true,
         "hasLicense": true,
@@ -1072,44 +1078,6 @@
       "rank": 27
     },
     {
-      "id": "github:lijiaqi-AI-Product-Manager/job_radar",
-      "title": "job_radar",
-      "fullName": "lijiaqi-AI-Product-Manager/job_radar",
-      "description": "给 AI 助手的求职搜索技能：中国校招、实习、社招与招聘日历。自然语言提问，获取岗位要求、来源链接与投递入口；支持 Skill / MCP。",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/lijiaqi-AI-Product-Manager/job_radar",
-      "updatedAt": "2026-11-29T01:17:44.000Z",
-      "license": "MIT",
-      "format": "Python repository",
-      "tags": [
-        "agent skills",
-        "ai assistant",
-        "campus recruitment",
-        "career",
-        "china",
-        "cli"
-      ],
-      "metrics": {
-        "downloads": 0,
-        "likes": 127,
-        "stars": 127,
-        "forks": 18
-      },
-      "quality": 95,
-      "score": 70,
-      "freshness": 99,
-      "popularity": 29,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 19,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 28
-    },
-    {
       "id": "hf:uplinkswitch/llm-api-pricing",
       "title": "Llm Api Pricing",
       "fullName": "uplinkswitch/llm-api-pricing",
@@ -1117,7 +1085,7 @@
       "source": "Hugging Face",
       "sourceKey": "huggingface",
       "url": "https://huggingface.co/datasets/uplinkswitch/llm-api-pricing",
-      "updatedAt": "2026-11-29T00:17:56.000Z",
+      "updatedAt": "2026-11-30T00:17:54.000Z",
       "license": "cc-by-4.0",
       "format": "Dataset",
       "tags": [
@@ -1129,7 +1097,7 @@
         "format:csv"
       ],
       "metrics": {
-        "downloads": 1223,
+        "downloads": 1216,
         "likes": 0,
         "stars": 0,
         "forks": 0
@@ -1145,45 +1113,269 @@
         "isFork": false,
         "isDirectDataset": true
       },
+      "rank": 28
+    },
+    {
+      "id": "hf:vezilka-ai/instruction-dataset-extraction-translation",
+      "title": "Instruction Dataset Extraction Translation",
+      "fullName": "vezilka-ai/instruction-dataset-extraction-translation",
+      "description": "Vezilka instruction datasets: English and Macedonian Public English instruction datasets, normalized into one chat format, with their machine translations into Macedonian. One config per source dataset; in each, an en…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/vezilka-ai/instruction-dataset-extraction-translation",
+      "updatedAt": "2026-11-29T21:59:03.000Z",
+      "license": "cc-by-nc-4.0",
+      "format": "Dataset",
+      "tags": [
+        "text generation",
+        "text",
+        "language:en",
+        "language:mk",
+        "license:cc by nc 4.0",
+        "size categories:100M<n<1B"
+      ],
+      "metrics": {
+        "downloads": 1932,
+        "likes": 0,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 88,
+      "score": 70,
+      "freshness": 99,
+      "popularity": 33,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 2,
+        "isFork": false,
+        "isDirectDataset": true
+      },
       "rank": 29
     },
     {
-      "id": "github:Drix10/ai-resources",
-      "title": "ai-resources",
-      "fullName": "Drix10/ai-resources",
-      "description": "100,000+ AI briefings in 41 categories: models, dev tools, agents, research, funding. New briefings are fact-checked against their source post and link to it. Plain Markdown, CC BY 4.0. MCP server + Agent Skill let Cl…",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/Drix10/ai-resources",
-      "updatedAt": "2026-11-28T18:00:19.000Z",
-      "license": "CC-BY-4.0",
-      "format": "HTML repository",
+      "id": "hf:MARK18964758/LLM_for_novel_with_history_and_superheroines",
+      "title": "LLM For Novel With History And Superheroines",
+      "fullName": "MARK18964758/LLM_for_novel_with_history_and_superheroines",
+      "description": "LLM for novel with history and superheroines This dataset contains the complete text of several novel, fully generated with the assistance of open-source large language models (LLMs). It represents an experiment in la…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/MARK18964758/LLM_for_novel_with_history_and_superheroines",
+      "updatedAt": "2026-11-29T03:19:42.000Z",
+      "license": "mit",
+      "format": "Dataset",
       "tags": [
-        "ai",
-        "ai agents",
-        "ai news",
-        "ai resources",
-        "ai tools",
-        "artificial intelligence"
+        "license:mit",
+        "region:us"
       ],
       "metrics": {
-        "downloads": 0,
-        "likes": 135,
-        "stars": 135,
-        "forks": 27
+        "downloads": 3863,
+        "likes": 1,
+        "stars": 0,
+        "forks": 0
       },
-      "quality": 95,
+      "quality": 80,
       "score": 70,
+      "freshness": 97,
+      "popularity": 37,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 0,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 30
+    },
+    {
+      "id": "hf:inesc-id/multimodal_care",
+      "title": "Multimodal Care",
+      "fullName": "inesc-id/multimodal_care",
+      "description": "CARE: A Multimodal Corpus for Studying Speech and Non-Verbal Communication Across Multiple Medical Conditions CARE is a multimodal English dataset comprising approximately 144 hours of clinical interviews from 622 pro…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/inesc-id/multimodal_care",
+      "updatedAt": "2026-11-27T15:06:20.000Z",
+      "license": "other",
+      "format": "Dataset",
+      "tags": [
+        "audio classification",
+        "video classification",
+        "text classification",
+        "tabular classification",
+        "tabular",
+        "text"
+      ],
+      "metrics": {
+        "downloads": 734,
+        "likes": 4,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 100,
+      "score": 70,
+      "freshness": 95,
+      "popularity": 31,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 7,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 31
+    },
+    {
+      "id": "hf:LocalLLMAdvisor/local-llm-advisor-benchmarks",
+      "title": "Local Llm Advisor Benchmarks",
+      "fullName": "LocalLLMAdvisor/local-llm-advisor-benchmarks",
+      "description": "Local LLM Advisor: measured llama.cpp benchmarks 624 llama.cpp measurements (llama-bench, plus a few llama-server chat-timing rows from the Strata comparisons) taken by Local LLM Advisor on rented NVIDIA GPUs, coverin…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/LocalLLMAdvisor/local-llm-advisor-benchmarks",
+      "updatedAt": "2026-11-30T15:48:19.000Z",
+      "license": "cc-by-4.0",
+      "format": "Dataset",
+      "tags": [
+        "tabular",
+        "text",
+        "language:en",
+        "license:cc by 4.0",
+        "size categories:n<1K",
+        "format:csv"
+      ],
+      "metrics": {
+        "downloads": 400,
+        "likes": 2,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 88,
+      "score": 69,
+      "freshness": 100,
+      "popularity": 28,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 2,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 32
+    },
+    {
+      "id": "hf:alvaroluceroo/llm-api-pricing",
+      "title": "Llm Api Pricing",
+      "fullName": "alvaroluceroo/llm-api-pricing",
+      "description": "LLM API pricing dataset Prices of the current large language model APIs, as published by their makers, with the day each price was last verified and the maker's page it was read from, plus a record of every change to…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/alvaroluceroo/llm-api-pricing",
+      "updatedAt": "2026-11-30T08:26:35.000Z",
+      "license": "cc-by-4.0",
+      "format": "Dataset",
+      "tags": [
+        "other",
+        "tabular",
+        "text",
+        "language:en",
+        "license:cc by 4.0",
+        "size categories:n<1K"
+      ],
+      "metrics": {
+        "downloads": 454,
+        "likes": 1,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 92,
+      "score": 69,
+      "freshness": 99,
+      "popularity": 28,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 3,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 33
+    },
+    {
+      "id": "hf:antrikshti/llm-api-pricing",
+      "title": "Llm Api Pricing",
+      "fullName": "antrikshti/llm-api-pricing",
+      "description": "LLM API Pricing Timeline Input, output, cached input, batch, cache write and long-context prices per million tokens for the main LLM APIs, read daily from each provider's official pricing page, with every change dated…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/antrikshti/llm-api-pricing",
+      "updatedAt": "2026-11-29T22:18:43.000Z",
+      "license": "cc-by-4.0",
+      "format": "Dataset",
+      "tags": [
+        "text",
+        "tabular",
+        "language:en",
+        "license:cc by 4.0",
+        "size categories:1K<n<10K",
+        "format:csv"
+      ],
+      "metrics": {
+        "downloads": 670,
+        "likes": 0,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 88,
+      "score": 69,
+      "freshness": 99,
+      "popularity": 28,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 2,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 34
+    },
+    {
+      "id": "hf:AmigaMeow/llm-leaderboard",
+      "title": "Llm Leaderboard",
+      "fullName": "AmigaMeow/llm-leaderboard",
+      "description": "LLM Leaderboard (Arena x API pricing) Daily-updated LLM leaderboard combining LMArena human-preference (Arena) scores with OpenRouter public pricing, so you can answer \"what should I use at $X?\" — a question neither s…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/AmigaMeow/llm-leaderboard",
+      "updatedAt": "2026-11-29T16:24:27.000Z",
+      "license": "cc-by-4.0",
+      "format": "Dataset",
+      "tags": [
+        "tabular",
+        "text",
+        "language:en",
+        "language:zh",
+        "license:cc by 4.0",
+        "size categories:n<1K"
+      ],
+      "metrics": {
+        "downloads": 934,
+        "likes": 0,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 88,
+      "score": 69,
       "freshness": 98,
       "popularity": 30,
       "signals": {
         "hasDescription": true,
         "hasLicense": true,
-        "tagCount": 20,
+        "tagCount": 2,
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 30
+      "rank": 35
     },
     {
       "id": "hf:AgriManager-Framework/schema-results-t22-llm",
@@ -1205,14 +1397,14 @@
         "size categories:n<1K"
       ],
       "metrics": {
-        "downloads": 912,
+        "downloads": 915,
         "likes": 0,
         "stars": 0,
         "forks": 0
       },
       "quality": 92,
-      "score": 70,
-      "freshness": 98,
+      "score": 69,
+      "freshness": 96,
       "popularity": 30,
       "signals": {
         "hasDescription": true,
@@ -1221,37 +1413,150 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 31
+      "rank": 36
     },
     {
-      "id": "hf:vezilka-ai/instruction-dataset-extraction-translation",
-      "title": "Instruction Dataset Extraction Translation",
-      "fullName": "vezilka-ai/instruction-dataset-extraction-translation",
-      "description": "Vezilka instruction datasets: English and Macedonian Public English instruction datasets, normalized into one chat format, with their machine translations into Macedonian. One config per source dataset; in each, an en…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/vezilka-ai/instruction-dataset-extraction-translation",
-      "updatedAt": "2026-11-28T10:46:21.000Z",
-      "license": "cc-by-nc-4.0",
-      "format": "Dataset",
+      "id": "zenodo:24690659",
+      "title": "Code - MRSNet",
+      "fullName": "zenodo:24690659",
+      "description": "MRSNet provides neural-network quantification of magnetic resonance spectra, with a focus on MEGA-PRESS, together with basis simulation, dataset generation, model training, model selection and spectral analysis.",
+      "source": "Zenodo",
+      "sourceKey": "zenodo",
+      "url": "https://zenodo.org/records/24690659",
+      "updatedAt": "2026-11-30T16:40:07.307Z",
+      "license": "agpl-3.0-or-later",
+      "format": "Software",
       "tags": [
-        "text generation",
-        "text",
-        "language:en",
-        "language:mk",
-        "license:cc by nc 4.0",
-        "size categories:100M<n<1B"
+        "magnetic resonance spectroscopy",
+        "MEGA PRESS",
+        "metabolite quantification",
+        "neural networks"
       ],
       "metrics": {
-        "downloads": 1839,
+        "downloads": 42,
+        "likes": 42,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 91,
+      "score": 68,
+      "freshness": 100,
+      "popularity": 23,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 4,
+        "isFork": false,
+        "isDirectDataset": true,
+        "isAiRelevant": true
+      },
+      "rank": 37
+    },
+    {
+      "id": "hf:megrisdal/llms-txt",
+      "title": "Llms Txt",
+      "fullName": "megrisdal/llms-txt",
+      "description": "Context & Motivation https://llmstxt.org/ is a project from Answer.AI which proposes to \"standardise on using an /llms.txt file to provide information to help LLMs use a website at inference time.\" I've noticed many t…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/megrisdal/llms-txt",
+      "updatedAt": "2026-11-30T10:44:14.000Z",
+      "license": "cc0-1.0",
+      "format": "Dataset",
+      "tags": [
+        "text",
+        "license:cc0 1.0",
+        "size categories:n<1K",
+        "format:parquet",
+        "library:datasets",
+        "library:pandas"
+      ],
+      "metrics": {
+        "downloads": 178,
+        "likes": 13,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 84,
+      "score": 68,
+      "freshness": 100,
+      "popularity": 27,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 1,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 38
+    },
+    {
+      "id": "hf:dvcorg/test-datachain-llm-eval",
+      "title": "Test Datachain Llm Eval",
+      "fullName": "dvcorg/test-datachain-llm-eval",
+      "description": "Hugging Face Hub 上的 AI 数据集，建议打开数据卡查看字段、许可和使用方式。",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/dvcorg/test-datachain-llm-eval",
+      "updatedAt": "2026-11-30T09:42:32.000Z",
+      "license": "mit",
+      "format": "Dataset",
+      "tags": [
+        "text",
+        "license:mit",
+        "size categories:n<1K",
+        "format:parquet",
+        "library:datasets",
+        "library:pandas"
+      ],
+      "metrics": {
+        "downloads": 4316,
+        "likes": 1,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 64,
+      "score": 68,
+      "freshness": 99,
+      "popularity": 38,
+      "signals": {
+        "hasDescription": false,
+        "hasLicense": true,
+        "tagCount": 1,
+        "isFork": false,
+        "isDirectDataset": true
+      },
+      "rank": 39
+    },
+    {
+      "id": "hf:terminalworld/TerminalWorld-Multimodal",
+      "title": "TerminalWorld Multimodal",
+      "fullName": "terminalworld/TerminalWorld-Multimodal",
+      "description": "TerminalWorld Multimodal: Agentic Terminal Use Is Visual Evaluating multimodal agents on 365 real TUI tasks across 3D CAD, science, design, and live control. Dataset Summary Terminals are widely treated as purely text…",
+      "source": "Hugging Face",
+      "sourceKey": "huggingface",
+      "url": "https://huggingface.co/datasets/terminalworld/TerminalWorld-Multimodal",
+      "updatedAt": "2026-11-29T17:42:15.000Z",
+      "license": "apache-2.0",
+      "format": "Dataset",
+      "tags": [
+        "image text to text",
+        "text",
+        "language:en",
+        "license:apache 2.0",
+        "size categories:n<1K",
+        "format:json"
+      ],
+      "metrics": {
+        "downloads": 498,
         "likes": 0,
         "stars": 0,
         "forks": 0
       },
       "quality": 88,
-      "score": 70,
+      "score": 68,
       "freshness": 98,
-      "popularity": 33,
+      "popularity": 27,
       "signals": {
         "hasDescription": true,
         "hasLicense": true,
@@ -1259,159 +1564,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 32
-    },
-    {
-      "id": "github:yzhao062/awesome-auditable-ai",
-      "title": "awesome-auditable-ai",
-      "fullName": "yzhao062/awesome-auditable-ai",
-      "description": "Auditing AI agents: a curated list of papers, tools, datasets, benchmarks, and standards covering reliability, monitoring, failure attribution, and decision records.",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/yzhao062/awesome-auditable-ai",
-      "updatedAt": "2026-11-27T05:37:42.000Z",
-      "license": "CC0-1.0",
-      "format": "Python repository",
-      "tags": [
-        "agent evaluation",
-        "agent reliability",
-        "agentic ai",
-        "ai agents",
-        "ai safety",
-        "auditable"
-      ],
-      "metrics": {
-        "downloads": 0,
-        "likes": 167,
-        "stars": 167,
-        "forks": 57
-      },
-      "quality": 95,
-      "score": 70,
-      "freshness": 96,
-      "popularity": 32,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 13,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 33
-    },
-    {
-      "id": "github:alibaba/aacr-bench",
-      "title": "aacr-bench",
-      "fullName": "alibaba/aacr-bench",
-      "description": "An Alibaba open-source multi-language benchmark for evaluating LLMs in repository-level automatic code review, featuring an AI-assisted and expert-verified dataset.",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/alibaba/aacr-bench",
-      "updatedAt": "2026-11-26T05:24:18.000Z",
-      "license": "Apache-2.0",
-      "format": "Python repository",
-      "tags": [
-        "benchmark",
-        "code review",
-        "multi language",
-        "repository level context",
-        "software engineering",
-        "Python"
-      ],
-      "metrics": {
-        "downloads": 0,
-        "likes": 268,
-        "stars": 268,
-        "forks": 35
-      },
-      "quality": 95,
-      "score": 70,
-      "freshness": 94,
-      "popularity": 34,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 5,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 34
-    },
-    {
-      "id": "hf:NoeFlandre/benchmark-llms-landuse-relevance",
-      "title": "Benchmark Llms Landuse Relevance",
-      "fullName": "NoeFlandre/benchmark-llms-landuse-relevance",
-      "description": "Land-use relevance benchmark Can a language model tell when a sentence describes something a satellite can see? Code · Methods and provenance Each sentence describes a place. It is labeled yes if it has a land-use, la…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/NoeFlandre/benchmark-llms-landuse-relevance",
-      "updatedAt": "2026-11-23T12:50:16.000Z",
-      "license": "mit",
-      "format": "Dataset",
-      "tags": [
-        "text classification",
-        "tabular",
-        "text",
-        "geospatial",
-        "language:af",
-        "language:am"
-      ],
-      "metrics": {
-        "downloads": 6496,
-        "likes": 0,
-        "stars": 0,
-        "forks": 0
-      },
-      "quality": 96,
-      "score": 70,
-      "freshness": 90,
-      "popularity": 38,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 4,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 35
-    },
-    {
-      "id": "github:tensorflow/datasets",
-      "title": "datasets",
-      "fullName": "tensorflow/datasets",
-      "description": "TFDS is a collection of datasets ready to use with TensorFlow, Jax, ...",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/tensorflow/datasets",
-      "updatedAt": "2026-11-13T13:39:57.000Z",
-      "license": "Apache-2.0",
-      "format": "Python repository",
-      "tags": [
-        "data",
-        "dataset",
-        "datasets",
-        "jax",
-        "machine learning",
-        "numpy"
-      ],
-      "metrics": {
-        "downloads": 0,
-        "likes": 4611,
-        "stars": 4611,
-        "forks": 1598
-      },
-      "quality": 95,
-      "score": 70,
-      "freshness": 75,
-      "popularity": 54,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 7,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 36
+      "rank": 40
     },
     {
       "id": "hf:hoangphu7122002ai/llm-serving-bench-runs",
@@ -1429,14 +1582,14 @@
         "region:us"
       ],
       "metrics": {
-        "downloads": 1610,
+        "downloads": 1658,
         "likes": 0,
         "stars": 0,
         "forks": 0
       },
       "quality": 80,
-      "score": 69,
-      "freshness": 100,
+      "score": 68,
+      "freshness": 98,
       "popularity": 32,
       "signals": {
         "hasDescription": true,
@@ -1445,83 +1598,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 37
-    },
-    {
-      "id": "hf:antrikshti/llm-api-pricing",
-      "title": "Llm Api Pricing",
-      "fullName": "antrikshti/llm-api-pricing",
-      "description": "LLM API Pricing Timeline Input, output, cached input, batch, cache write and long-context prices per million tokens for the main LLM APIs, read daily from each provider's official pricing page, with every change dated…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/antrikshti/llm-api-pricing",
-      "updatedAt": "2026-11-28T22:18:43.000Z",
-      "license": "cc-by-4.0",
-      "format": "Dataset",
-      "tags": [
-        "text",
-        "tabular",
-        "language:en",
-        "license:cc by 4.0",
-        "size categories:1K<n<10K",
-        "format:csv"
-      ],
-      "metrics": {
-        "downloads": 673,
-        "likes": 0,
-        "stars": 0,
-        "forks": 0
-      },
-      "quality": 88,
-      "score": 69,
-      "freshness": 99,
-      "popularity": 28,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 2,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 38
-    },
-    {
-      "id": "hf:AmigaMeow/llm-leaderboard",
-      "title": "Llm Leaderboard",
-      "fullName": "AmigaMeow/llm-leaderboard",
-      "description": "LLM Leaderboard (Arena x API pricing) Daily-updated LLM leaderboard combining LMArena human-preference (Arena) scores with OpenRouter public pricing, so you can answer \"what should I use at $X?\" — a question neither s…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/AmigaMeow/llm-leaderboard",
-      "updatedAt": "2026-11-28T16:17:07.000Z",
-      "license": "cc-by-4.0",
-      "format": "Dataset",
-      "tags": [
-        "tabular",
-        "text",
-        "language:en",
-        "language:zh",
-        "license:cc by 4.0",
-        "size categories:n<1K"
-      ],
-      "metrics": {
-        "downloads": 958,
-        "likes": 0,
-        "stars": 0,
-        "forks": 0
-      },
-      "quality": 88,
-      "score": 69,
-      "freshness": 98,
-      "popularity": 30,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 2,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 39
+      "rank": 41
     },
     {
       "id": "hf:AtesiT/ru-llm-judge-dataset",
@@ -1543,14 +1620,14 @@
         "format:optimized parquet"
       ],
       "metrics": {
-        "downloads": 1257,
+        "downloads": 1250,
         "likes": 0,
         "stars": 0,
         "forks": 0
       },
       "quality": 84,
-      "score": 69,
-      "freshness": 98,
+      "score": 68,
+      "freshness": 96,
       "popularity": 31,
       "signals": {
         "hasDescription": true,
@@ -1559,158 +1636,7 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 40
-    },
-    {
-      "id": "hf:br-llm-data/cutia-corpus-v1",
-      "title": "Cutia Corpus V1",
-      "fullName": "br-llm-data/cutia-corpus-v1",
-      "description": "CutIA-Corpus v1.1 Corpus em português para pré-treinamento continuado (CPT) de modelos de linguagem, montado pelo grupo BR-LLM. Reúne 35 fontes num schema único, deduplicadas entre si (exato e fuzzy), com contagem de…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/br-llm-data/cutia-corpus-v1",
-      "updatedAt": "2026-11-25T04:54:01.000Z",
-      "license": "未标注",
-      "format": "Dataset",
-      "tags": [
-        "text generation",
-        "tabular",
-        "text",
-        "language:pt",
-        "size categories:1B<n<10B",
-        "format:parquet"
-      ],
-      "metrics": {
-        "downloads": 16600,
-        "likes": 0,
-        "stars": 0,
-        "forks": 0
-      },
-      "quality": 76,
-      "score": 69,
-      "freshness": 92,
-      "popularity": 42,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": false,
-        "tagCount": 3,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 41
-    },
-    {
-      "id": "github:jonathanwvd/awesome-industrial-datasets",
-      "title": "awesome-industrial-datasets",
-      "fullName": "jonathanwvd/awesome-industrial-datasets",
-      "description": "A curated collection of public industrial datasets.",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/jonathanwvd/awesome-industrial-datasets",
-      "updatedAt": "2026-11-21T12:23:29.000Z",
-      "license": "NOASSERTION",
-      "format": "Open source",
-      "tags": [
-        "awesome list",
-        "dataset",
-        "industry 40",
-        "machine learning",
-        "time series"
-      ],
-      "metrics": {
-        "downloads": 0,
-        "likes": 652,
-        "stars": 652,
-        "forks": 91
-      },
-      "quality": 95,
-      "score": 69,
-      "freshness": 86,
-      "popularity": 40,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 5,
-        "isFork": false,
-        "isDirectDataset": true
-      },
       "rank": 42
-    },
-    {
-      "id": "github:capitalone/DataProfiler",
-      "title": "DataProfiler",
-      "fullName": "capitalone/DataProfiler",
-      "description": "What's in your data? Extract schema, statistics and entities from datasets",
-      "source": "GitHub",
-      "sourceKey": "github",
-      "url": "https://github.com/capitalone/DataProfiler",
-      "updatedAt": "2026-11-17T19:03:48.000Z",
-      "license": "Apache-2.0",
-      "format": "Python repository",
-      "tags": [
-        "avro",
-        "csv",
-        "data analysis",
-        "data labels",
-        "data science",
-        "dataprofiling"
-      ],
-      "metrics": {
-        "downloads": 0,
-        "likes": 1601,
-        "stars": 1601,
-        "forks": 197
-      },
-      "quality": 95,
-      "score": 69,
-      "freshness": 81,
-      "popularity": 45,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 20,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 43
-    },
-    {
-      "id": "hf:dvcorg/test-datachain-llm-eval",
-      "title": "Test Datachain Llm Eval",
-      "fullName": "dvcorg/test-datachain-llm-eval",
-      "description": "Hugging Face Hub 上的 AI 数据集，建议打开数据卡查看字段、许可和使用方式。",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/dvcorg/test-datachain-llm-eval",
-      "updatedAt": "2026-11-29T00:06:45.000Z",
-      "license": "mit",
-      "format": "Dataset",
-      "tags": [
-        "text",
-        "license:mit",
-        "size categories:n<1K",
-        "format:parquet",
-        "library:datasets",
-        "library:pandas"
-      ],
-      "metrics": {
-        "downloads": 4568,
-        "likes": 1,
-        "stars": 0,
-        "forks": 0
-      },
-      "quality": 64,
-      "score": 68,
-      "freshness": 99,
-      "popularity": 38,
-      "signals": {
-        "hasDescription": false,
-        "hasLicense": true,
-        "tagCount": 1,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 44
     },
     {
       "id": "hf:BinPrey/x86-instruction-test-vectors",
@@ -1732,14 +1658,14 @@
         "library:pandas"
       ],
       "metrics": {
-        "downloads": 767,
+        "downloads": 779,
         "likes": 1,
         "stars": 0,
         "forks": 0
       },
       "quality": 84,
       "score": 68,
-      "freshness": 98,
+      "freshness": 96,
       "popularity": 30,
       "signals": {
         "hasDescription": true,
@@ -1748,140 +1674,98 @@
         "isFork": false,
         "isDirectDataset": true
       },
-      "rank": 45
+      "rank": 43
     },
     {
-      "id": "hf:Wangyq112233/chinese-multimodal-news-forgery",
-      "title": "Chinese Multimodal News Forgery",
-      "fullName": "Wangyq112233/chinese-multimodal-news-forgery",
-      "description": "Chinese Multimodal News Forgery Dataset This repository provides the 5,574-sample benchmark subset, its fixed data splits, and the additional 550-sample all-image test set for the Chinese Multimodal News Forgery Bench…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/Wangyq112233/chinese-multimodal-news-forgery",
-      "updatedAt": "2026-11-28T06:01:31.000Z",
-      "license": "other",
-      "format": "Dataset",
+      "id": "zenodo:24690993",
+      "title": "Open SOC SIEM: A zero-install security operations training platform with an attack simulator and log analyzer",
+      "fullName": "zenodo:24690993",
+      "description": "<p>Open SOC SIEM is a zero-install, browser-based security operations training platform for students and researchers. Formerly released as Open-Clinic-SRA SIEM Demo (v1.0.x).</p><p>Contents: (1) an Attack Simulator wi…",
+      "source": "Zenodo",
+      "sourceKey": "zenodo",
+      "url": "https://zenodo.org/records/24690993",
+      "updatedAt": "2026-11-30T16:51:37.254Z",
+      "license": "apache2.0",
+      "format": "Software",
       "tags": [
-        "text classification",
-        "image classification",
-        "image",
-        "language:zh",
-        "license:other",
-        "region:us"
+        "SIEM",
+        "prompt injection",
+        "LLM agents",
+        "federated learning",
+        "data poisoning",
+        "healthcare cybersecurity"
       ],
       "metrics": {
-        "downloads": 337,
-        "likes": 1,
+        "downloads": 16,
+        "likes": 16,
         "stars": 0,
         "forks": 0
       },
-      "quality": 92,
-      "score": 68,
-      "freshness": 98,
-      "popularity": 26,
+      "quality": 95,
+      "score": 66,
+      "freshness": 100,
+      "popularity": 17,
       "signals": {
         "hasDescription": true,
         "hasLicense": true,
-        "tagCount": 3,
+        "tagCount": 11,
         "isFork": false,
-        "isDirectDataset": true
+        "isDirectDataset": true,
+        "isAiRelevant": true
       },
-      "rank": 46
+      "rank": 44
     },
     {
-      "id": "hf:alvaroluceroo/llm-api-pricing",
-      "title": "Llm Api Pricing",
-      "fullName": "alvaroluceroo/llm-api-pricing",
-      "description": "LLM API pricing dataset Prices of the current large language model APIs, as published by their makers, with the day each price was last verified and the maker's page it was read from, plus a record of every change to…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/alvaroluceroo/llm-api-pricing",
-      "updatedAt": "2026-11-27T13:37:07.000Z",
+      "id": "zenodo:24690579",
+      "title": "Replication package for Individual Fairness: A Systematic Literature Review",
+      "fullName": "zenodo:24690579",
+      "description": "<p>This Dataset includes the replication package for the Individual Fairness: Systematic Literature Review. It contains the source list, appendices with the mathematical formulations of individual fairness notions and…",
+      "source": "Zenodo",
+      "sourceKey": "zenodo",
+      "url": "https://zenodo.org/records/24690579",
+      "updatedAt": "2026-11-30T16:37:57.030Z",
       "license": "cc-by-4.0",
       "format": "Dataset",
       "tags": [
-        "other",
-        "tabular",
-        "text",
-        "language:en",
-        "license:cc by 4.0",
-        "size categories:n<1K"
+        "Machine Learning, Individual Fairness, Systematic Literature Review, Taxonomy, Individual Bias"
       ],
       "metrics": {
-        "downloads": 441,
-        "likes": 1,
+        "downloads": 23,
+        "likes": 23,
         "stars": 0,
         "forks": 0
       },
-      "quality": 92,
-      "score": 68,
-      "freshness": 96,
-      "popularity": 28,
+      "quality": 79,
+      "score": 64,
+      "freshness": 100,
+      "popularity": 19,
       "signals": {
         "hasDescription": true,
         "hasLicense": true,
-        "tagCount": 3,
+        "tagCount": 1,
         "isFork": false,
-        "isDirectDataset": true
+        "isDirectDataset": true,
+        "isAiRelevant": true
       },
-      "rank": 47
+      "rank": 45
     },
     {
-      "id": "hf:ALMData/llm-residual-v8-train",
-      "title": "Llm Residual V8 Train",
-      "fullName": "ALMData/llm-residual-v8-train",
-      "description": "LLM-Residual pair training v8: training data Everything pair training v8 of the LLM-Residual Phi-4-multimodal model reads, as rows of train/ (training) and heldout/ (held-out evaluation). Each row is one utterance: ro…",
-      "source": "Hugging Face",
-      "sourceKey": "huggingface",
-      "url": "https://huggingface.co/datasets/ALMData/llm-residual-v8-train",
-      "updatedAt": "2026-11-27T01:49:14.000Z",
-      "license": "other",
-      "format": "Dataset",
-      "tags": [
-        "automatic speech recognition",
-        "tabular",
-        "text",
-        "language:en",
-        "license:other",
-        "size categories:1M<n<10M"
-      ],
-      "metrics": {
-        "downloads": 513,
-        "likes": 0,
-        "stars": 0,
-        "forks": 0
-      },
-      "quality": 92,
-      "score": 68,
-      "freshness": 96,
-      "popularity": 27,
-      "signals": {
-        "hasDescription": true,
-        "hasLicense": true,
-        "tagCount": 3,
-        "isFork": false,
-        "isDirectDataset": true
-      },
-      "rank": 48
-    },
-    {
-      "id": "zenodo:24653250",
-      "title": "Replication code for: Cycle-preserving vascular homology and a safety-constrained clinical agent for intracranial aneurysm decision support",
-      "fullName": "zenodo:24653250",
-      "description": "<p>Replication codebase for <em>Cycle-preserving vascular homology and a safety-constrained clinical agent for intracranial aneurysm decision support</em> (<strong>CycleVasc-Agent</strong>).</p> <p>This software archi…",
+      "id": "zenodo:24674309",
+      "title": "Impacts of Generative AI Tool Usage on Student Productivity, Self-Efficacy, Creativity and Privacy",
+      "fullName": "zenodo:24674309",
+      "description": "<p>Generative Artificial Intelligence tools are increasingly being used by students, raising questions and concerns about their effects on productivity, learning and skills. These issues were investigated through a su…",
       "source": "Zenodo",
       "sourceKey": "zenodo",
-      "url": "https://zenodo.org/records/24653250",
-      "updatedAt": "2026-11-29T13:55:32.900Z",
-      "license": "mit-license",
-      "format": "Software",
+      "url": "https://zenodo.org/records/24674309",
+      "updatedAt": "2026-11-30T16:55:37.258Z",
+      "license": "cc-by-nc-sa-4.0",
+      "format": "Conference paper",
       "tags": [
-        "Circle of Willis",
-        "Intracranial aneurysm",
-        "Persistent homology",
-        "Cross modal distillation",
-        "Clinical LLM agent",
-        "Calibration"
+        "Artificial Intelligence",
+        "Student",
+        "Self Efficacy",
+        "Creativity",
+        "Privacy"
       ],
       "metrics": {
         "downloads": 0,
@@ -1896,39 +1780,153 @@
       "signals": {
         "hasDescription": true,
         "hasLicense": true,
-        "tagCount": 8,
+        "tagCount": 5,
         "isFork": false,
         "isDirectDataset": true,
         "isAiRelevant": true
       },
-      "rank": 49
+      "rank": 46
     },
     {
-      "id": "zenodo:24652571",
-      "title": "Boundary flags in Toda and Springer theory: Relative Hall reassociation and spectral specialization",
-      "fullName": "zenodo:24652571",
-      "description": "<p>The AI disclosure is posted in the description. This article is human-written. ChatGPT is used to correct grammar and clarify ambiguities in expressions, and no substantial content is generated by any sort of LLM.…",
+      "id": "zenodo:24589398",
+      "title": "Artificial Intelligence in Engineering Mathematics Education: Benefits and Challenges",
+      "fullName": "zenodo:24589398",
+      "description": "<p>Artificial Intelligence (AI) is increasingly integrated into mathematics education to support teaching, learning, and assessment. This paper examines the advantages and disadvantages of using AI in teaching and lea…",
       "source": "Zenodo",
       "sourceKey": "zenodo",
-      "url": "https://zenodo.org/records/24652571",
-      "updatedAt": "2026-11-29T13:23:46.721Z",
-      "license": "cc-by-4.0",
-      "format": "Preprint",
-      "tags": [],
+      "url": "https://zenodo.org/records/24589398",
+      "updatedAt": "2026-11-30T16:53:51.252Z",
+      "license": "cc-by-nc-sa-4.0",
+      "format": "Conference paper",
+      "tags": [
+        "AI integration",
+        "engineering mathematics education",
+        "pedagogical design"
+      ],
       "metrics": {
         "downloads": 0,
         "likes": 0,
         "stars": 0,
         "forks": 0
       },
-      "quality": 45,
-      "score": 50,
+      "quality": 87,
+      "score": 58,
       "freshness": 100,
       "popularity": 0,
       "signals": {
         "hasDescription": true,
         "hasLicense": true,
-        "tagCount": 0,
+        "tagCount": 3,
+        "isFork": false,
+        "isDirectDataset": true,
+        "isAiRelevant": true
+      },
+      "rank": 47
+    },
+    {
+      "id": "zenodo:24349061",
+      "title": "Generative AI in Action: EOSC-ARENA Use Case Webinar (Part 1)",
+      "fullName": "zenodo:24349061",
+      "description": "<div class=\"SCXW134155039 BCX2\"> <div class=\"OutlineElement Ltr SCXW134155039 BCX2\"> <p class=\"Paragraph SCXW134155039 BCX2\"><span class=\"TextRun SCXW134155039 BCX2\"><span class=\"NormalTextRun SCXW134155039 BCX2\">The…",
+      "source": "Zenodo",
+      "sourceKey": "zenodo",
+      "url": "https://zenodo.org/records/24349061",
+      "updatedAt": "2026-11-30T16:48:40.802Z",
+      "license": "cc-by-4.0",
+      "format": "Presentation",
+      "tags": [
+        "Agentic artificial intelligence",
+        "Open science"
+      ],
+      "metrics": {
+        "downloads": 0,
+        "likes": 0,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 83,
+      "score": 57,
+      "freshness": 100,
+      "popularity": 0,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 2,
+        "isFork": false,
+        "isDirectDataset": true,
+        "isAiRelevant": true
+      },
+      "rank": 48
+    },
+    {
+      "id": "zenodo:24589539",
+      "title": "AC-PRISM: A Conceptual Framework for Human-Centred Automatic Control Education in Engineering",
+      "fullName": "zenodo:24589539",
+      "description": "<p>Automatic control education must respond to digitalisation, sustainability, and ethics without losing technical rigour. Yet many courses still rely on decontextualised exercises and fragmented laboratory experience…",
+      "source": "Zenodo",
+      "sourceKey": "zenodo",
+      "url": "https://zenodo.org/records/24589539",
+      "updatedAt": "2026-11-30T16:54:48.210Z",
+      "license": "cc-by-nc-sa-4.0",
+      "format": "Conference paper",
+      "tags": [
+        ": Automatic Control Education",
+        "Design Based Research",
+        "Project Based Learning",
+        "Responsible AI",
+        "DMAIC"
+      ],
+      "metrics": {
+        "downloads": 0,
+        "likes": 0,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 65,
+      "score": 54,
+      "freshness": 100,
+      "popularity": 0,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 5,
+        "isFork": false,
+        "isDirectDataset": false,
+        "isAiRelevant": true
+      },
+      "rank": 49
+    },
+    {
+      "id": "zenodo:24674172",
+      "title": "Exploring the Impact of Generative AI on the Mindset of Engineering Students for Process Design and Problem Solving",
+      "fullName": "zenodo:24674172",
+      "description": "<p>The rapid integration of Generative Artificial Intelligence (GenAI) into engineering education is transforming how students approach complex problem-solving. This study examines changes in engineering students' sel…",
+      "source": "Zenodo",
+      "sourceKey": "zenodo",
+      "url": "https://zenodo.org/records/24674172",
+      "updatedAt": "2026-11-30T16:56:27.007Z",
+      "license": "cc-by-nc-sa-4.0",
+      "format": "Conference paper",
+      "tags": [
+        "GenAI",
+        "AI mindset",
+        "educational innovation",
+        "higher education"
+      ],
+      "metrics": {
+        "downloads": 0,
+        "likes": 0,
+        "stars": 0,
+        "forks": 0
+      },
+      "quality": 61,
+      "score": 53,
+      "freshness": 100,
+      "popularity": 0,
+      "signals": {
+        "hasDescription": true,
+        "hasLicense": true,
+        "tagCount": 4,
         "isFork": false,
         "isDirectDataset": false,
         "isAiRelevant": true
